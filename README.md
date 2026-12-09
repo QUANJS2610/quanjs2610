@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="assets/banner.png" alt="SAP ABAP Technical Consultant · S/4HANA · RAP · CDS · Clean Core" width="100%"/>
+  <img src="assets/banner.png" alt="Senior SAP ABAP Technical Consultant · S/4HANA · RAP · CDS · Clean Core" width="100%"/>
 
   <h1>Hi, I'm Quan 👋</h1>
-  <p><b>SAP ABAP Technical Consultant</b> · S/4HANA · RAP · CDS · OData · Clean Core</p>
+  <p><b>Senior SAP ABAP Technical Consultant</b> · S/4HANA · RAP · CDS · OData · Clean Core</p>
 
   <a href="https://www.linkedin.com/in/quanjs2610"><img src="https://img.shields.io/badge/LinkedIn-quanjs2610-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:quanntd2610@gmail.com"><img src="https://img.shields.io/badge/Email-quanntd2610%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>

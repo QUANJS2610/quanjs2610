@@ -10,7 +10,7 @@
 
 ## 🧭 About me
 
-- 💼 SAP ABAP Technical Consultant at **FPT Software**: **5+ years**, **6 SAP S/4HANA projects** across on-premise, RISE with SAP and private cloud.
+- 💼 Senior SAP ABAP Technical Consultant at **FPT Software**: **5+ years**, **6 SAP S/4HANA projects** across on-premise, RISE with SAP and private cloud.
 - 🏗️ Currently building **Clean Core** extensions (RAP business objects, CDS models, OData services for **Fiori Elements** apps, on released APIs) for a global electronic-components manufacturer, working offshore with a Korean team.
 - ⚡ I like making slow ABAP fast: typically reports from *hours to minutes*, or from *tens of minutes to under a minute*.
 - 🖥️ SAP Fiori: Fiori Elements on RAP services (UI annotations), plus **freestyle SAPUI5** apps.
